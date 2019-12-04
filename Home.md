@@ -2,7 +2,7 @@
 
 Documentation:
 
-* [String]()
+* [String](https://github.com/lionkor/String/wiki/Documentation---String)
 * [StringBuilder]()
 * [StringView]()
 
