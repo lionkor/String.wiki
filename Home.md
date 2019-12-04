@@ -2,7 +2,7 @@
 
 Documentation:
 
-[String]()
-[StringBuilder]()
-[StringView]()
+* [String]()
+* [StringBuilder]()
+* [StringView]()
 
